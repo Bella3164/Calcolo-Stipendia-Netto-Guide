@@ -1,0 +1,480 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Come Calcolare lo Stipendio Netto in Italia — Guida Completa 2026</title>
+<meta name="description" content="Guida completa 2026 per calcolare lo stipendio netto in Italia: IRPEF, INPS, addizionali regionali, detrazioni familiari, cuneo fiscale e benefit aziendali.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1B2A41;
+    --paper:#F6F2E9;
+    --olive:#5C6B3C;
+    --coral:#D9603B;
+    --gold:#B98B3E;
+    --line:#DAD2BF;
+    --ink-soft:#4A5568;
+    --card:#FFFFFF;
+  }
+
+  *{box-sizing:border-box; margin:0; padding:0;}
+
+  html{scroll-behavior:smooth;}
+
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Source Sans 3', sans-serif;
+    line-height:1.65;
+    font-size:17px;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation:none !important; transition:none !important;}
+  }
+
+  a{color:var(--coral);}
+
+  .wrap{
+    max-width:760px;
+    margin:0 auto;
+    padding:0 24px;
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    border-bottom:1px solid var(--line);
+    padding:72px 0 56px;
+    overflow:hidden;
+  }
+
+  .hero::before{
+    content:"";
+    position:absolute;
+    top:-120px; right:-120px;
+    width:360px; height:360px;
+    background:radial-gradient(circle, rgba(217,96,59,0.14) 0%, rgba(217,96,59,0) 70%);
+  }
+
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-family:'JetBrains Mono', monospace;
+    font-size:12.5px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--olive);
+    background:rgba(92,107,60,0.09);
+    border:1px solid rgba(92,107,60,0.25);
+    padding:5px 12px;
+    border-radius:100px;
+    margin-bottom:26px;
+  }
+
+  .eyebrow::before{
+    content:"";
+    width:6px; height:6px;
+    border-radius:50%;
+    background:var(--coral);
+  }
+
+  h1{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-size:clamp(2rem, 4.4vw, 3rem);
+    line-height:1.12;
+    letter-spacing:-0.01em;
+    color:var(--ink);
+    max-width:16ch;
+  }
+
+  h1 em{
+    font-style:italic;
+    color:var(--coral);
+  }
+
+  .lede{
+    margin-top:22px;
+    font-size:1.15rem;
+    color:var(--ink-soft);
+    max-width:58ch;
+  }
+
+  .hero-figures{
+    display:grid;
+    grid-template-columns:repeat(3, auto);
+    gap:36px;
+    margin-top:40px;
+    padding-top:28px;
+    border-top:1px solid var(--line);
+    width:fit-content;
+  }
+
+  .figure b{
+    display:block;
+    font-family:'Fraunces', serif;
+    font-size:1.5rem;
+    font-weight:600;
+    color:var(--olive);
+  }
+
+  .figure span{
+    font-size:0.82rem;
+    color:var(--ink-soft);
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+  }
+
+  /* ---------- ARTICLE BODY ---------- */
+  article{
+    padding:56px 0 40px;
+  }
+
+  article > p{
+    margin-bottom:20px;
+    color:var(--ink-soft);
+  }
+
+  section{
+    margin-top:52px;
+  }
+
+  .section-tag{
+    font-family:'JetBrains Mono', monospace;
+    font-size:12px;
+    letter-spacing:0.09em;
+    text-transform:uppercase;
+    color:var(--gold);
+    display:block;
+    margin-bottom:10px;
+  }
+
+  h2{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-size:1.7rem;
+    color:var(--ink);
+    letter-spacing:-0.005em;
+    margin-bottom:14px;
+    scroll-margin-top:24px;
+  }
+
+  h3{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-size:1.18rem;
+    color:var(--ink);
+    margin:26px 0 10px;
+  }
+
+  section > p{
+    color:var(--ink-soft);
+    margin-bottom:14px;
+  }
+
+  /* Bullet cards */
+  ul.feature-list{
+    list-style:none;
+    margin:18px 0 4px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+  }
+
+  ul.feature-list li{
+    position:relative;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-left:3px solid var(--olive);
+    padding:14px 18px;
+    border-radius:6px;
+    color:var(--ink);
+    font-size:0.98rem;
+  }
+
+  ul.feature-list li strong{
+    color:var(--ink);
+    font-weight:600;
+  }
+
+  ul.feature-list.warn li{
+    border-left-color:var(--coral);
+  }
+
+  /* Numbered steps */
+  ol.steps{
+    list-style:none;
+    counter-reset:step;
+    margin:20px 0 4px;
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+  }
+
+  ol.steps li{
+    counter-increment:step;
+    position:relative;
+    padding-left:46px;
+    color:var(--ink-soft);
+    min-height:30px;
+  }
+
+  ol.steps li::before{
+    content:counter(step);
+    position:absolute;
+    left:0; top:-2px;
+    width:30px; height:30px;
+    background:var(--ink);
+    color:var(--paper);
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:'JetBrains Mono', monospace;
+    font-size:13px;
+    font-weight:500;
+  }
+
+  /* Callout box */
+  .callout{
+    margin:28px 0;
+    padding:22px 24px;
+    background:linear-gradient(135deg, rgba(92,107,60,0.08), rgba(185,139,62,0.08));
+    border:1px solid rgba(92,107,60,0.25);
+    border-radius:10px;
+  }
+
+  .callout .section-tag{ color:var(--olive); }
+  .callout p{ color:var(--ink); margin-bottom:0; }
+
+  /* Divider ornament */
+  .divider{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin:52px 0 0;
+    color:var(--line);
+  }
+
+  .divider::before, .divider::after{
+    content:"";
+    flex:1;
+    height:1px;
+    background:var(--line);
+  }
+
+  .divider span{
+    font-family:'JetBrains Mono', monospace;
+    font-size:11px;
+    letter-spacing:0.12em;
+    color:var(--ink-soft);
+    text-transform:uppercase;
+  }
+
+  /* Conclusion / CTA */
+  .conclusion{
+    margin-top:56px;
+    padding:32px;
+    background:var(--ink);
+    color:var(--paper);
+    border-radius:14px;
+  }
+
+  .conclusion h2{
+    color:var(--paper);
+  }
+
+  .conclusion p{
+    color:#C9D2C2;
+  }
+
+  .conclusion .cta{
+    display:inline-block;
+    margin-top:18px;
+    background:var(--coral);
+    color:#fff;
+    text-decoration:none;
+    padding:12px 26px;
+    border-radius:100px;
+    font-weight:600;
+    font-size:0.95rem;
+    transition:transform 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .conclusion .cta:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 20px rgba(217,96,59,0.35);
+  }
+
+  footer{
+    padding:36px 0 60px;
+    text-align:center;
+    color:var(--ink-soft);
+    font-size:0.85rem;
+  }
+
+  @media (max-width:600px){
+    body{font-size:16px;}
+    .hero{padding:52px 0 40px;}
+    .hero-figures{grid-template-columns:repeat(3,1fr); gap:16px;}
+    article{padding:40px 0 24px;}
+    .conclusion{padding:24px;}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Guida fiscale · Aggiornata 2026</span>
+    <h1>Quanto ti resta <em>davvero</em> in tasca ogni mese</h1>
+    <p class="lede">Il passaggio da <a href="https://calcolostipendiosnetto.it.com/">calcolostipendiosnetto.it.com</a> segue regole precise: contributi, imposte, addizionali e detrazioni. Ecco come funziona il meccanismo, passo dopo passo.</p>
+
+    <div class="hero-figures">
+      <div class="figure"><b>3</b><span>Scaglioni IRPEF</span></div>
+      <div class="figure"><b>20</b><span>Regioni diverse</span></div>
+      <div class="figure"><b>9,19%</b><span>Quota INPS</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <article>
+    <p>Capire quanto guadagni realmente ogni mese è fondamentale per gestire il proprio budget familiare. Molti lavoratori italiani conoscono solo la propria Retribuzione Annua Lorda (RAL), ma non sanno come questa si trasforma nello stipendio netto che arriva effettivamente in busta paga.</p>
+
+    <section id="perche-complesso">
+      <span class="section-tag">01 — Il meccanismo</span>
+      <h2>Perché il passaggio da lordo a netto è complesso</h2>
+      <p>Il sistema fiscale italiano prevede diverse trattenute che riducono progressivamente il tuo reddito lordo:</p>
+      <ul class="feature-list">
+        <li><strong>Contributi previdenziali INPS</strong> — versati obbligatoriamente per la pensione futura.</li>
+        <li><strong>IRPEF</strong> — l'imposta sul reddito, calcolata a scaglioni progressivi.</li>
+        <li><strong>Addizionali regionali e comunali</strong> — variano in base al luogo di residenza.</li>
+        <li><strong>Detrazioni fiscali</strong> — riducono invece l'importo delle tasse dovute.</li>
+      </ul>
+      <p>Ogni componente ha regole proprie. Per questo due persone con lo stesso stipendio lordo possono ricevere importi netti diversi, semplicemente perché vivono in regioni differenti o hanno situazioni familiari diverse.</p>
+    </section>
+
+    <div class="divider"><span>Fattori chiave</span></div>
+
+    <section id="fattori">
+      <span class="section-tag">02 — Cosa incide sul netto</span>
+      <h2>I principali fattori che influenzano il tuo netto</h2>
+
+      <h3>1. La regione di residenza</h3>
+      <p>Le addizionali regionali IRPEF non sono uguali in tutta Italia. Alcune regioni applicano aliquote più basse, altre più alte:</p>
+      <ul class="feature-list">
+        <li>Le regioni del Nord-Est tendono ad avere addizionali più contenute.</li>
+        <li>Alcune regioni del Sud applicano aliquote superiori alla media nazionale.</li>
+        <li>Il divario tra la regione più conveniente e quella meno conveniente può superare 300-400 euro all'anno su uno stipendio medio.</li>
+      </ul>
+
+      <h3>2. Il tipo di contratto</h3>
+      <p>Il contratto di lavoro incide direttamente sui contributi versati:</p>
+      <ul class="feature-list">
+        <li>I contratti a tempo indeterminato e determinato seguono l'aliquota INPS standard.</li>
+        <li>I contratti di apprendistato beneficiano di un'aliquota INPS ridotta, che aumenta il netto mensile.</li>
+        <li>I contratti part-time seguono le stesse regole del full-time, ma proporzionate alle ore lavorate.</li>
+      </ul>
+
+      <h3>3. Il numero di mensilità</h3>
+      <p>Molti lavoratori si chiedono se sia meglio ricevere 12, 13 o 14 mensilità:</p>
+      <ul class="feature-list">
+        <li>Con più mensilità, l'importo mensile lordo diminuisce.</li>
+        <li>Il totale netto annuale rimane comunque invariato.</li>
+        <li>Cambia solo la distribuzione del reddito durante l'anno, utile per pianificare spese stagionali.</li>
+      </ul>
+
+      <h3>4. I familiari a carico</h3>
+      <p>Avere un coniuge o altri familiari a carico può aumentare significativamente il netto grazie alle detrazioni fiscali dedicate:</p>
+      <ul class="feature-list">
+        <li>Le detrazioni per i figli sotto i 21 anni sono state sostituite dall'Assegno Unico Universale.</li>
+        <li>Restano attive le detrazioni per coniuge a carico e per figli tra i 21 e i 30 anni.</li>
+        <li>Anche altri familiari conviventi, come genitori o fratelli, possono generare detrazioni aggiuntive.</li>
+      </ul>
+    </section>
+
+    <div class="callout">
+      <span class="section-tag">Cuneo fiscale</span>
+      <p>Negli ultimi anni il Governo italiano ha introdotto misure di riduzione del cuneo fiscale per aumentare il potere d'acquisto dei lavoratori dipendenti. Il beneficio favorisce soprattutto i redditi medio-bassi, si riduce progressivamente man mano che il reddito aumenta e si azzera oltre una certa soglia annua. Per chi guadagna intorno ai 25.000–30.000 euro lordi, può tradursi in diverse centinaia di euro in più ogni anno.</p>
+    </div>
+
+    <section id="benefit">
+      <span class="section-tag">03 — Vantaggi accessori</span>
+      <h2>Benefit aziendali: un vantaggio spesso sottovalutato</h2>
+      <p>Oltre allo stipendio base, molte aziende offrono benefit che aumentano il potere d'acquisto senza incidere sul reddito imponibile:</p>
+      <ul class="feature-list">
+        <li><strong>Buoni pasto elettronici</strong> — esenti fino a una soglia giornaliera stabilita per legge.</li>
+        <li><strong>Fringe benefit</strong> — auto aziendale o assicurazione sanitaria, con soglie di esenzione più alte per chi ha figli a carico.</li>
+        <li><strong>Welfare aziendale</strong> — asili nido, palestre e corsi di formazione, generalmente esenti da tassazione senza limiti specifici.</li>
+      </ul>
+      <p>Questi strumenti permettono ai datori di lavoro di offrire vantaggi concreti senza aumentare il costo del lavoro in modo proporzionale.</p>
+    </section>
+
+    <div class="divider"><span>Il calcolo, passo dopo passo</span></div>
+
+    <section id="come-stimare">
+      <span class="section-tag">04 — Il procedimento</span>
+      <h2>Come stimare il proprio stipendio netto in pochi passaggi</h2>
+      <p>Se vuoi avere un'idea approssimativa del tuo netto mensile, segui questo semplice processo:</p>
+      <ol class="steps">
+        <li>Parti dal tuo RAL (Reddito Annuo Lordo).</li>
+        <li>Sottrai la quota dei contributi INPS a tuo carico.</li>
+        <li>Calcola l'IRPEF sul reddito imponibile risultante, applicando gli scaglioni corretti.</li>
+        <li>Aggiungi le addizionali regionali e comunali della tua zona di residenza.</li>
+        <li>Sottrai le detrazioni fiscali a cui hai diritto (lavoro dipendente, familiari a carico).</li>
+        <li>Dividi il risultato finale per il numero di mensilità previste dal tuo contratto.</li>
+      </ol>
+      <p style="margin-top:20px;">Questo calcolo manuale richiede tempo e conoscenza delle normative fiscali aggiornate. Per questo molti lavoratori preferiscono affidarsi a calcolatori online aggiornati, che permettono di ottenere una stima accurata in pochi secondi inserendo semplicemente il proprio RAL, la regione di residenza e la situazione familiare.</p>
+    </section>
+
+    <section id="errori">
+      <span class="section-tag">05 — Attenzione</span>
+      <h2>Errori comuni da evitare</h2>
+      <p>Quando si stima lo stipendio netto, è facile commettere alcuni errori:</p>
+      <ul class="feature-list warn">
+        <li>Dimenticare di considerare le addizionali comunali, spesso trascurate rispetto a quelle regionali.</li>
+        <li>Non aggiornare i calcoli con le nuove aliquote IRPEF, che possono cambiare di anno in anno.</li>
+        <li>Ignorare l'effetto del cuneo fiscale, che può modificare sensibilmente il risultato finale.</li>
+        <li>Non tenere conto delle detrazioni familiari, soprattutto per chi ha un coniuge a carico.</li>
+      </ul>
+    </section>
+
+    <section id="perche-importante">
+      <span class="section-tag">06 — Utilità pratica</span>
+      <h2>Perché è importante conoscere il proprio netto in anticipo</h2>
+      <p>Sapere in anticipo quanto guadagnerai realmente è utile in diverse situazioni:</p>
+      <ul class="feature-list">
+        <li>Durante una <strong>trattativa di assunzione</strong>, per capire se l'offerta lorda proposta corrisponde alle tue aspettative economiche reali.</li>
+        <li>Nella <strong>pianificazione di un mutuo o di un prestito</strong>, dove le banche valutano il reddito netto disponibile.</li>
+        <li>Per <strong>confrontare offerte di lavoro</strong> in regioni diverse, considerando l'impatto delle addizionali locali.</li>
+        <li>Nella <strong>gestione del budget familiare</strong> mensile, evitando sorprese a fine mese.</li>
+      </ul>
+    </section>
+
+    <div class="conclusion">
+      <span class="section-tag">Conclusione</span>
+      <h2>Ogni caso è diverso, ma il meccanismo resta lo stesso</h2>
+      <p>Il calcolo dello stipendio netto in Italia dipende da molteplici variabili: RAL, regione, tipo di contratto, numero di mensilità e situazione familiare. Sebbene il meccanismo di base segua sempre lo stesso schema — lordo meno contributi, meno IRPEF, meno addizionali, più detrazioni — ogni caso specifico può presentare differenze significative.</p>
+      <p>Affidarsi a strumenti di calcolo aggiornati e affidabili resta il modo più rapido e preciso per ottenere una stima realistica del proprio reddito mensile, senza dover studiare manualmente le normative fiscali in continua evoluzione.</p>
+    </div>
+
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    Guida aggiornata alle normative fiscali 2026 · Contenuto a scopo informativo, non sostituisce la consulenza di un commercialista.
+  </div>
+</footer>
+
+</body>
+</html>
